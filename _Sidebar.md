@@ -3,7 +3,7 @@
 ## Index
 
  - **File Structure**
-	 - KeyServer file structure.
+	 - [[Folder Content|KeyServer-Folder-Content]]
  - **Installation**
 	- Oracle Java 8 (JRE). 
 	- Redis database.
@@ -14,7 +14,7 @@
  	- IP white list file.
  - **How to use?**
 	 - Launch KeyServer instance.
-		 - Optional fields.
+		 - [[Optional fields.|KeyServer-Launch-Optional]].
 	 - Available options list.
 		 - Show KeyServer global status.
 		 - Private key provisioning.

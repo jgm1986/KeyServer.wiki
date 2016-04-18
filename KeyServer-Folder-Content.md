@@ -1,4 +1,6 @@
-# KeyServer: Folder Content
+# KeyServer File Structure
+
+## Folder Content
 
 A correct installation of the KeyServer tool should be contain the following files and directories:
 
@@ -21,6 +23,6 @@ A correct installation of the KeyServer tool should be contain the following fil
 
 **Notes**
 
-\* The user can change the 'general.properties' file place and name if it's specified as input parameter during KeyServer launch command. *See: [How to use? /Launch KeyServer instance./Optional fields.](ks-launch-optional)*
+\* The user can change the 'general.properties' file place and name if it's specified as input parameter during KeyServer launch command. *See: [[How to use? / Launch KeyServer instance. / Optional fields.|KeyServer-Launch-Optional]]*
 
 \*\*The HTTPs server certificate name and location can be specified on 'general.properties' configuration file.

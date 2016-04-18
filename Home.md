@@ -1,86 +1,21 @@
 # Open Source KeyServer
+```
++------------------------------------------------------------------------+
+|                          OpenSource KeyServer                          |
+|                          --------------------                          |
++------------------------------------------------------------------------+
+                                                                   v0.3.0
+[ INFO ] - Configuration file correctly loaded.
+[ INFO ] - Connecting to database.
+[ INFO ] - Database connection established.
+[ INFO ] - Loading HTTPs server certificate.
+[ INFO ] - HTTPs server certificate correctly loaded.
+[ INFO ] - Starting HTTP server...
+[ WARN ] - There are no whitelist file. Allowing all IPs.
+[ INFO ] - KeyServer now is ready...
+>>
+```
 
+Welcome to the Open Source KeyServer Wiki. Here you will find all necessary to install, configure and manage your own KeyServer.
 
-## Index
-
- - **Installation**
-	- [Oracle Java 8 (JRE).](## lkjljlkjlkjlkj) 
-	- Redis database.
-	- GNU Screen.
-	- OpenSSL.
- - **Configuration**
- 	- KeyServer configuration file.
- 	- IP white list file.
- - **How to use?**
-	 - Launch KeyServer instance.
-		 - Optional fields.
-	 - Available options list.
-		 - Show KeyServer global status.
-		 - Private key provisioning.
-		 - Delete provisioned keys.
-		 - Find keys on database.
-		 - List all database content.
-	 - Close KeyServer. 
- - **OpenSSL Certificate Management**
-	 - Get certificate fingerprint SHA1.
-	 - Transform certificate to KeyServer format.
- 
-
-
-## asdfasdfsadf
-
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-
-
-
-
-## lkjljlkjlkjlkj
-
-
-
-## asdfasdfsadf
-
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
-
-## asdfasdfsadf
+Please, click on the desired section on the right panel.

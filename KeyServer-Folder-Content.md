@@ -1,6 +1,4 @@
-# KeyServer File Structure
-
-## Folder Content
+# Folder Content
 
 A correct installation of the KeyServer tool should be contain the following files and directories:
 

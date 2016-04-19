@@ -1,6 +1,6 @@
 # How to Find a Private Key on KeyServer Database
 
-This process is very simple, you only need the certificate fingerprint SHA1.
+This process is very simple, you only need the [[certificate fingerprint SHA1|OpenSSL-Fingerprint]].
 
  1. Select the 'Find' option on KeyServer menu (use 'F' and press ENTER):
     ```

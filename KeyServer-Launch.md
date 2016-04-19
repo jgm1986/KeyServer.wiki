@@ -33,4 +33,4 @@ Follow these steps for execute the KeyServer:
      ```
 
 **Note:**
-You can launch an instance of this OpenSource KeyServer using an external configuration file with the [[optional execution flag|KeyServer-Launch-Optional]].
+You can launch an instance of this OpenSource KeyServer using an external configuration file with the [[optional input|KeyServer-Launch-Optional]].

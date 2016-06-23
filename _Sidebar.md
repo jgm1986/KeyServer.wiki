@@ -24,7 +24,7 @@
 	 - [[Close KeyServer|KeyServer-Close]]
  - **OpenSSL Certificate Management**
 	 - [[Get certificate fingerprint SHA1|OpenSSL-Fingerprint]]
-	 - [[Transform certificate to KeyServer format|OpenSSL-Certificate-Format]]
+	 - [[Transform certificate private key to KeyServer format|OpenSSL-Certificate-Format]]
  - **Updates**
 	 - [[How to update to the last KeyServer version?|KeyServer-Update]]
 

@@ -10,6 +10,7 @@
 	3. [[GNU Screen|Screen-Install]]
 	4. [[OpenSSL|OpenSSL-Install]]
  - **Configuration**
+ 	- [[KeyServer self-signed certificate|KeyServer-Self-Signed-Certificate]]
  	- [[KeyServer configuration file|KeyServer-Config-File]]
  	- [[IP white list file|KeyServer-IPWhite-List]]
  - **How to use?**

@@ -4,9 +4,9 @@ Download, extract and compile last version of [Redis](http://redis.io/download "
 
 ```shell
 $ sudo apt-get install build-essential
-$ wget http://download.redis.io/releases/redis-3.0.7.tar.gz
-$ tar xzf redis-3.0.7.tar.gz
-$ cd redis-3.0.7
+$ wget http://download.redis.io/redis-stable.tar.gz
+$ tar xzf redis-stable.tar.gz
+$ cd redis-stable
 $ make
 ```
 
@@ -46,7 +46,7 @@ $ crontab -e
 Insert the following line:
 
 ```
-@reboot $HOME/redis-3.0.7/src/redis-server $HOME/redis-3.0.7/redis.conf
+@reboot $HOME/redis-stable/src/redis-server $HOME/redis-stable/redis.conf
 ```
 
 ## Redis Security

@@ -8,7 +8,7 @@
 	1. [[Oracle Java 8 (JRE)|JavaRE-Install]]
 	2. [[Redis database|Redis-Install]]
 	3. [[GNU Screen|Screen-Install]]
-	4. [[OpenSSL|OpenSSL-Installa]]
+	4. [[OpenSSL|OpenSSL-Install]]
  - **Configuration**
  	- [[KeyServer configuration file|KeyServer-Config-File]]
  	- [[IP white list file|KeyServer-IPWhite-List]]

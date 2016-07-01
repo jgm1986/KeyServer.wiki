@@ -4,12 +4,13 @@
 
  - **File Structure**
 	 - [[Folder Content|KeyServer-Folder-Content]]
- - **Installation**
-	- [[Oracle Java 8 (JRE)|JavaRE-Install]]
-	- [[Redis database|Redis-Install]]
-	- [[GNU Screen|Screen-Install]]
-	- [[OpenSSL|OpenSSL-Installa]]
+ - **Installation Process**
+	1. [[Oracle Java 8 (JRE)|JavaRE-Install]]
+	2. [[Redis database|Redis-Install]]
+	3. [[GNU Screen|Screen-Install]]
+	4. [[OpenSSL|OpenSSL-Install]]
  - **Configuration**
+ 	- [[KeyServer self-signed certificate|KeyServer-Self-Signed-Certificate]]
  	- [[KeyServer configuration file|KeyServer-Config-File]]
  	- [[IP white list file|KeyServer-IPWhite-List]]
  - **How to use?**
@@ -24,7 +25,7 @@
 	 - [[Close KeyServer|KeyServer-Close]]
  - **OpenSSL Certificate Management**
 	 - [[Get certificate fingerprint SHA1|OpenSSL-Fingerprint]]
-	 - [[Transform certificate to KeyServer format|OpenSSL-Certificate-Format]]
+	 - [[Transform certificate private key to KeyServer format|OpenSSL-Certificate-Format]]
  - **Updates**
 	 - [[How to update to the last KeyServer version?|KeyServer-Update]]
 
@@ -32,6 +33,7 @@
 
 ## KeyServer Develop
 
+ - [[Code Dependencies Management|KeyServer-Dependencies]]
  - [[KeyServer Code Architecture|KeyServer-Develop-Architecture]]
  - [[Source Code Packages|KeyServer-Develop-Packages]]
  - [[Communication Protocol|KeyServer-Develop-Protocol]]

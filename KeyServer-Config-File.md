@@ -41,6 +41,7 @@ serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_12
 ## Data Base Configuration
 dbAddress=192.168.11.180
 dbPort=6379
+dbPassword=foobared
 
 ## IP White List file
 whiteList=IP_whitelist.txt
@@ -56,10 +57,12 @@ whiteList=IP_whitelist.txt
 **SSL parameters**
 - *serverKeyFile*: Private key used to https:// KeyServer requests.
 - *serverKeyPass*: Key used to load the private key.
+- *serverBacklog*: This field is used to define the number of incoming parallel HTTPS connections that the KeyServer will be accept. The `0` value, means that the KeyServer accept the number of parallel conections specified by the operating system.
 
 **Data Base Configuration**
 - *dbAddress*: Redis database server IP.
 - *dbPort*: Redis database port.
+- *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during the Redis database config process.
 
 **IP White List**
 - *whiteList*: List with the IP authorized to use this KeyServer. If this file is not pressent, all incomming IP  connections will be processed.

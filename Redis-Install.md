@@ -35,9 +35,37 @@ redis> get foo
 "bar"
 ```
 
-## Automatic start
+## Redis Security Configuration
+Open the Redis configuration file using an editor like nano:
 
-Open crontab:
+```
+nano $HOME/redis-stable/redis.conf
+```
+
+Delete the first `#` symbol for the `bind` parameter and set it according to your requirements:
+-  Localhost access: `bind 127.0.0.1`
+-  Remote access: If you need to access to the Redis database remotely, take additional security actions for protect your private keys. For example, using a Firewall. The bind field should be: `bind PUT_HERE_YOUR_REMOTE_REDIS_SERVER_IP`
+
+The easy way to restrict Redis access only to `localhost` connections is changing 'bind' parameter on configuration file to this:
+
+```
+bind 127.0.0.1
+```
+
+**Note:** "Bind" parameter is commented by default. It means Redis accepts all incoming connections.
+
+Finally, enable Redis for use password for the incoming connections. Remove the `#` symbol for the following line:
+
+```
+requirepass foobared
+``` 
+
+Change the `foobared` string with your own password. Save the changes and continue this tutorial.
+
+
+## Redis Auto-start
+
+You can configure Redis for automatic start using Crontab. Open the Crontab editor with this command:
 
 ```
 $ crontab -e
@@ -48,13 +76,3 @@ Insert the following line:
 ```
 @reboot $HOME/redis-stable/src/redis-server $HOME/redis-stable/redis.conf
 ```
-
-## Redis Security
-
-The easy way to restrict Redis access only for 'localhost' connections is changing 'bind' parameter on configuration file to this:
-
-```
-bind 127.0.0.1
-```
-
-**Note:** "Bind" parameter is commented by default. It means Redis accepts all connections.

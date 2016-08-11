@@ -63,13 +63,27 @@ Follow this steps:
     ```
 Write the certificate file full qualified name:
 
-/home/USER/KeyServer/PRIVATEKEY.key
+>> /home/USER/KeyServer/PRIVATEKEY.key
     ```
- 4.  If the certificate provision has been executed correctly, you receive this message:
+ 4. The KeyServer provision tool will ask you if want to remove the current private key after a specific date automatically. If you want save this private key at Redis database unlimitedly, write `n` and continue with the step number 6 from this tutorial. Otherwise, continue with the next point.
+    ```
+ Do you want remove automatically this current private key
+ in a specific date? (y/n): y
+    ```
+
+ 5. Enter the date and time when this private key will be unavailable:
+    ```
+ Write the certificate expiration date. If you don't provide
+ the date, the private key will be present inside database
+ ulimited. You must remove it manually.
+
+ Write the date using this format (yyyy.MM.dd-HH:mm:ss): 2017.01.15-09:07:00
+    ```
+
+ 6.  If the certificate provision has been executed correctly, you receive this message:
     ```
 [ INFO ] - The certificate has been included on database.
 >>
-
     ```
  
 **Note:**

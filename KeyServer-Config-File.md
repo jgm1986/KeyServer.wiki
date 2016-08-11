@@ -62,7 +62,7 @@ whiteList=IP_whitelist.txt
 **Data Base Configuration**
 - *dbAddress*: Redis database server IP.
 - *dbPort*: Redis database port.
-- *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during the Redis database config process.
+- *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during [Redis database security configuration process](Redis-Install).
 
 **IP White List**
 - *whiteList*: List with the IP authorized to use this KeyServer. If this file is not pressent, all incomming IP  connections will be processed.

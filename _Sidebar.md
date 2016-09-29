@@ -4,11 +4,13 @@
 
  - **File Structure**
 	 - [[Folder Content|KeyServer-Folder-Content]]
- - **Installation Process**
+ - **Pre-Installation Process**
 	1. [[Oracle Java 8 (JRE)|JavaRE-Install]]
 	2. [[Redis database|Redis-Install]]
 	3. [[GNU Screen|Screen-Install]]
 	4. [[OpenSSL|OpenSSL-Install]]
+ - **Installation Process**
+	1. [[KeyServer Install|KeyServer-Install]]
  - **Configuration**
  	- [[KeyServer self-signed certificate|KeyServer-Self-Signed-Certificate]]
  	- [[KeyServer configuration file|KeyServer-Config-File]]

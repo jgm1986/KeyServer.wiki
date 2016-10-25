@@ -7,7 +7,7 @@ Follow these steps for execute the KeyServer:
  3. If will be necessary, please add the IP address from your authorized hosts to the [[Whitelist file|KeyServer-IPWhite-List]].
  4. The KeyServer instance runs under [[Java 8|JavaRE-Install]]. Please execute this command as 'root':
  ```
- $ sudo java -jar KeyServer-v0.3.1.jar
+ $ sudo java -jar KeyServer-v0.3.2.jar
 
  ```
  5.  If all works correctly, the KeyServer will start and you'll see an output similar to:
@@ -19,7 +19,7 @@ Follow these steps for execute the KeyServer:
 |                          OpenSource KeyServer                          |
 |                          --------------------                          |
 +------------------------------------------------------------------------+
-                                                                   v0.3.1
+                                                                   v0.3.2
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
 [ INFO ] - Database connection established.

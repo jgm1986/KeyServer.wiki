@@ -4,7 +4,7 @@
 |                          OpenSource KeyServer                          |
 |                          --------------------                          |
 +------------------------------------------------------------------------+
-                                                                   v0.3.1
+                                                                   v0.3.2
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
 [ INFO ] - Database connection established.

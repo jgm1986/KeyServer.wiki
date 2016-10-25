@@ -41,3 +41,8 @@
  - [[Source Code Packages|KeyServer-Develop-Packages]]
  - [[Communication Protocol|KeyServer-Develop-Protocol]]
  - [[KeyServer Client API|KeyServer-Client-API]]
+
+### Testing & Performance
+
+ - [[Certificate Tool|Tests-CertTool]]
+ - [[JConsole|Performance-JConsole]]

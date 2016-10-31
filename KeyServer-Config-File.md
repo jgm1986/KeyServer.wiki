@@ -42,6 +42,7 @@ serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_12
 dbAddress=192.168.11.180
 dbPort=6379
 dbPassword=foobared
+dbIndex=0
 
 ## IP White List file
 whiteList=IP_whitelist.txt
@@ -63,6 +64,7 @@ whiteList=IP_whitelist.txt
 - *dbAddress*: Redis database server IP.
 - *dbPort*: Redis database port.
 - *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during [Redis database security configuration process](Redis-Install).
+- *dbIndex*: This field is optional. It's required when the private keys will be stored in a Redis DB index different to 0. If the specified value is not valid or not included on config file, KeyServer will show a warning message and the execution will continue normally using 0 as DB index.
 
 **IP White List**
 - *whiteList*: List with the IP authorized to use this KeyServer. If this file is not pressent, all incomming IP  connections will be processed.

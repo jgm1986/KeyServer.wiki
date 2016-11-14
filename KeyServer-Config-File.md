@@ -53,12 +53,16 @@ whiteList=IP_whitelist.txt
 **HTTPS Server Configuration**
 - *serverAddress*: IP listener address for KeyServer incoming requests.
 - *serverPort*: KeyServer listening port.
-- *serverBacklog*: Number of maximum concurrent incoming connections (0 = System default).
 
 **SSL parameters**
+- *serverSSLContext*: 
 - *serverKeyFile*: Private key used to https:// KeyServer requests.
 - *serverKeyPass*: Key used to load the private key.
 - *serverBacklog*: This field is used to define the number of incoming parallel HTTPS connections that the KeyServer will be accept. The `0` value, means that the KeyServer accept the number of parallel conections specified by the operating system.
+- *serverKeyManagerFactory*:
+- *serverTrustManagerFactory*:
+- *serverKeyStore*:
+- *serverCiphersSuites*: Cipher suites available for the KeyServer HTTPS connection.
 
 **Data Base Configuration**
 - *dbAddress*: Redis database server IP.

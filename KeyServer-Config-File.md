@@ -39,7 +39,7 @@ serverKeyStore=JKS
 serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
 
 ## Data Base Configuration
-dbAddress=192.168.11.180
+dbAddress=127.0.0.1
 dbPort=6379
 dbPassword=foobared
 dbIndex=0

@@ -7,9 +7,17 @@ A correct installation of the KeyServer tool should be contain the following fil
 |
 ├───logs/ 							# Logs folder.
 |   |
-|   ├───current-status.log       	# Current log.
+|   ├───security/ 					# Security logs folder.
+|   |   |
+|   |   ├───security.log       		# Current security log.
+|   |   |
+|   |   └───archived.20xx-xx-xx.log	# Archeived security log.
 |   |
-|   └───keyserver.20xx-xx-xx.log	# Archeived log.
+|   └───status/						# KeyServer status logs folder.
+|       |
+|       ├───status.log       		# Current status log.
+|       |
+|       └───archived.20xx-xx-xx.log	# Archeived security log.
 |
 ├───KeyServer-vx.x.x.jar			# KeyServer executable .jar file.
 |   

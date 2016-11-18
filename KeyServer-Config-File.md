@@ -19,6 +19,9 @@ The following page shows the structure used by KeyServer for custom its settings
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+## General Settings
+ksCheckUpdates=3600000
+
 ## HTTPS Server Configuration
 serverAddress=0.0.0.0
 serverPort=1443
@@ -43,12 +46,16 @@ dbAddress=127.0.0.1
 dbPort=6379
 dbPassword=foobared
 dbIndex=0
+dbCheckInterval=1000
 
 ## IP White List file
 whiteList=IP_whitelist.txt
 ```
 
 ## Config file parameters description
+
+**General**
+- *ksCheckUpdates*: This field is mandatory and the uints used are milliseconds. This value is used to set the interval value in milliseconds for check if there are a new KeyServer version available on GitHub. This interval is used to verify if the KeyServer HTTPS server certificate has been expired too. The value must be greather than 60000ms.
 
 **HTTPS Server Configuration**
 - *serverAddress*: IP listener address for KeyServer incoming requests.
@@ -69,6 +76,7 @@ whiteList=IP_whitelist.txt
 - *dbPort*: Redis database port.
 - *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during [Redis database security configuration process](Redis-Install).
 - *dbIndex*: This field is optional. It's required when the private keys will be stored in a Redis DB index different to 0. If the specified value is not valid or not included on config file, KeyServer will show a warning message and the execution will continue normally using 0 as DB index.
+- *dbCheckInterval*: This field is mandatory. Value specified in milliseconds. This value represents when the Redis DB connection will be tested with a PING periodically. If the DB connection is broken when the KeyServer is running, it will try to connect automatically. The field value must be greather than 100ms.
 
 **IP White List**
 - *whiteList*: List with the IP authorized to use this KeyServer. If this file is not pressent, all incomming IP  connections will be processed.

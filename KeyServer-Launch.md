@@ -7,7 +7,7 @@ Follow these steps for execute the KeyServer:
  3. If will be necessary, please add the IP address from your authorized hosts to the [[Whitelist file|KeyServer-IPWhite-List]].
  4. The KeyServer instance runs under [[Java 8|JavaRE-Install]]. Please execute this command as 'root':
  ```
- $ sudo java -jar KeyServer-v0.3.2.jar
+ $ sudo java -jar KeyServer-v0.3.3.jar
 
  ```
  5.  If all works correctly, the KeyServer will start and you'll see an output similar to:
@@ -19,9 +19,10 @@ Follow these steps for execute the KeyServer:
 |                          OpenSource KeyServer                          |
 |                          --------------------                          |
 +------------------------------------------------------------------------+
-                                                                   v0.3.2
+                                                                   v0.3.3
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
+[ WARN ] - Redis DB index not present or not valid. Using default index (0).
 [ INFO ] - Database connection established.
 [ INFO ] - Loading HTTPs server certificate.
 [ INFO ] - HTTPs server certificate correctly loaded.
@@ -29,7 +30,6 @@ Follow these steps for execute the KeyServer:
 [ WARN ] - There are no whitelist file. Allowing all IPs.
 [ INFO ] - KeyServer now is ready...
 >>
-
      ```
 
 **Note:**

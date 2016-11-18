@@ -10,8 +10,8 @@ If you need to check the status from a running KeyServer, write 'I' and press 'E
   Info
   ----
   - Running since: Tue Oct 25 14:53:05 BST 2016
-  - Current version: v0.3.2
-  - Last version available: v0.3.2
+  - Current version: v0.3.3
+  - Last version available: v0.3.3
     URL: https://github.com/mami-project/KeyServer
 
   Services

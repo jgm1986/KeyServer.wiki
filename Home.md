@@ -1,12 +1,14 @@
 # Open Source KeyServer
+
 ```
 +------------------------------------------------------------------------+
 |                          OpenSource KeyServer                          |
 |                          --------------------                          |
 +------------------------------------------------------------------------+
-                                                                   v0.3.2
+                                                                   v0.3.3
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
+[ WARN ] - Redis DB index not present or not valid. Using default index (0).
 [ INFO ] - Database connection established.
 [ INFO ] - Loading HTTPs server certificate.
 [ INFO ] - HTTPs server certificate correctly loaded.

@@ -5,6 +5,6 @@ By default, the KeyServer try to load a properties file witch name 'general.prop
 You can specific another configuration file in different place and with other name using this command:
 
 ```
-$ sudo java -jar KeyServer-v0.3.2.jar -c /home/USER/otherDir/ext_ks_conf.properties
+$ sudo java -jar KeyServer-v0.3.3.jar -c /home/USER/otherDir/ext_ks_conf.properties
 
 ```

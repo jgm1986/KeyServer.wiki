@@ -28,18 +28,19 @@ serverPort=1443
 
 ## SSL parameters
 # Values for SSL Context: SSLv2, SSLv3, TLS, TLSv1, TLSv1.1, TLSv1.2
-serverSSLContext=TLSv1.2
-serverKeyFile=HTTPS_keystore.ks
-serverKeyPass=123456
-serverBacklog=0
+####serverSSLContext=TLSv1.2  # DEPRECATED
+serverKeyStoreFile=ksserverkey.jks
+serverKeyStorePassword=123456
+serverKeyManagerPassword=123456
+####serverBacklog=0  # DEPRECATED
 # Values for serverKeyManagerFactory: PKIX, SunX509
-serverKeyManagerFactory=SunX509
+####serverKeyManagerFactory=SunX509  # DEPRECATED
 # Values for serverTrustManagerFactory:	PKIX (X509 or SunPKIX), SunX509
-serverTrustManagerFactory=SunX509
+####serverTrustManagerFactory=SunX509  # DEPRECATED
 # Values for serverKeyStore: jceks, jks, pkcs12
-serverKeyStore=JKS
+####serverKeyStore=JKS  # DEPRECATED
 # Ciphers names separated with commas.
-serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA
+#### serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA  # DEPRECATED
 
 ## Data Base Configuration
 dbAddress=127.0.0.1

@@ -63,14 +63,14 @@ whiteList=IP_whitelist.txt
 - *serverPort*: KeyServer listening port.
 
 **SSL parameters**
-- *serverSSLContext*: 
-- *serverKeyFile*: Private key used to https:// KeyServer requests.
-- *serverKeyPass*: Key used to load the private key.
-- *serverBacklog*: This field is used to define the number of incoming parallel HTTPS connections that the KeyServer will be accept. The `0` value, means that the KeyServer accept the number of parallel conections specified by the operating system.
-- *serverKeyManagerFactory*:
-- *serverTrustManagerFactory*:
-- *serverKeyStore*:
-- *serverCiphersSuites*: Cipher suites available for the KeyServer HTTPS connection.
+- ~~*serverSSLContext*:~~
+- *serverKeyStoreFile*: Private key used to https:// KeyServer requests.
+- *serverKeyStorePassword*: Key used to load the private key.
+- ~~*serverBacklog*: This field is used to define the number of incoming parallel HTTPS connections that the KeyServer will be accept. The `0` value, means that the KeyServer accept the number of parallel conections specified by the operating system.~~
+- *serverKeyManagerPassword*:
+- ~~*serverTrustManagerFactory*:~~
+- ~~*serverKeyStore*:~~
+- ~~*serverCiphersSuites*: Cipher suites available for the KeyServer HTTPS connection.~~
 
 **Data Base Configuration**
 - *dbAddress*: Redis database server IP.

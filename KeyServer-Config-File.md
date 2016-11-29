@@ -27,30 +27,18 @@ serverAddress=0.0.0.0
 serverPort=1443
 
 ## SSL parameters
-# Values for SSL Context: SSLv2, SSLv3, TLS, TLSv1, TLSv1.1, TLSv1.2
-####serverSSLContext=TLSv1.2  # DEPRECATED
-serverKeyStoreFile=ksserverkey.jks
+serverKeyStoreFile=config/ksserverkey.jks
 serverKeyStorePassword=123456
 serverKeyManagerPassword=123456
-####serverBacklog=0  # DEPRECATED
-# Values for serverKeyManagerFactory: PKIX, SunX509
-####serverKeyManagerFactory=SunX509  # DEPRECATED
-# Values for serverTrustManagerFactory:	PKIX (X509 or SunPKIX), SunX509
-####serverTrustManagerFactory=SunX509  # DEPRECATED
-# Values for serverKeyStore: jceks, jks, pkcs12
-####serverKeyStore=JKS  # DEPRECATED
-# Ciphers names separated with commas.
-#### serverCiphersSuites=TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA  # DEPRECATED
+serverIdleTimeout=30000
+serverIpWhiteList=127.0.0.1
 
 ## Data Base Configuration
-dbAddress=127.0.0.1
+dbAddress=127.0.0.1 & 192.168.1.30
 dbPort=6379
 dbPassword=foobared
 dbIndex=0
 dbCheckInterval=1000
-
-## IP White List file
-whiteList=IP_whitelist.txt
 ```
 
 ## Config file parameters description
@@ -61,16 +49,13 @@ whiteList=IP_whitelist.txt
 **HTTPS Server Configuration**
 - *serverAddress*: IP listener address for KeyServer incoming requests.
 - *serverPort*: KeyServer listening port.
+- *serverIpWhiteList*: This field is optional. Contains all IPs with authorization for KeyServer use. You can use all [InetAddress](http://docs.oracle.com/javase/8/docs/api/java/net/InetAddress.html?is-external=true) supported format. If you need more info about how to fill this field, please go to the [[IP white list|KeyServer-IPWhite-List]] section..
 
 **SSL parameters**
-- ~~*serverSSLContext*:~~
-- *serverKeyStoreFile*: Private key used to https:// KeyServer requests.
-- *serverKeyStorePassword*: Key used to load the private key.
-- ~~*serverBacklog*: This field is used to define the number of incoming parallel HTTPS connections that the KeyServer will be accept. The `0` value, means that the KeyServer accept the number of parallel conections specified by the operating system.~~
-- *serverKeyManagerPassword*:
-- ~~*serverTrustManagerFactory*:~~
-- ~~*serverKeyStore*:~~
-- ~~*serverCiphersSuites*: Cipher suites available for the KeyServer HTTPS connection.~~
+- *serverKeyStoreFile*: File whith the server certificate and private key used by Jetty for create the https:// service.
+- *serverKeyStorePassword*: File key store password.
+- *serverKeyManagerPassword*: File key manager password.
+- *serverIdleTimeout*: The time in milliseconds that the connection can be idle before it is closed.
 
 **Data Base Configuration**
 - *dbAddress*: Redis database server IP.
@@ -78,7 +63,4 @@ whiteList=IP_whitelist.txt
 - *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during [Redis database security configuration process](Redis-Install).
 - *dbIndex*: This field is optional. It's required when the private keys will be stored in a Redis DB index different to 0. If the specified value is not valid or not included on config file, KeyServer will show a warning message and the execution will continue normally using 0 as DB index.
 - *dbCheckInterval*: This field is mandatory. Value specified in milliseconds. This value represents when the Redis DB connection will be tested with a PING periodically. If the DB connection is broken when the KeyServer is running, it will try to connect automatically. The field value must be greather than 100ms.
-
-**IP White List**
-- *whiteList*: List with the IP authorized to use this KeyServer. If this file is not pressent, all incomming IP  connections will be processed.
 

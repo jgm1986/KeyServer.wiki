@@ -14,7 +14,7 @@
  - **Configuration**
  	- [[KeyServer self-signed certificate|KeyServer-Self-Signed-Certificate]]
  	- [[KeyServer configuration file|KeyServer-Config-File]]
- 	- [[IP white list file|KeyServer-IPWhite-List]]
+ 	- [[Client IP white list|KeyServer-IPWhite-List]]
  - **How to use?**
 	 - [[Launch KeyServer instance|KeyServer-Launch]]
 		 - [[Optional fields|KeyServer-Launch-Optional]]

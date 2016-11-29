@@ -5,30 +5,35 @@ A correct installation of the KeyServer tool should be contain the following fil
 ```
 /
 |
-├───logs/ 							# Logs folder.
+├───config/ 					# KeyServer configuration folder.
 |   |
-|   ├───security/ 					# Security logs folder.
-|   |   |
-|   |   ├───security.log       		# Current security log.
-|   |   |
-|   |   └───archived.20xx-xx-xx.log	# Archeived security log.
+|   ├───config.properties		# KeyServer configuration file*.
 |   |
-|   └───status/						# KeyServer status logs folder.
-|       |
-|       ├───status.log       		# Current status log.
-|       |
-|       └───archived.20xx-xx-xx.log	# Archeived security log.
+|   └───ksserverkey.jks			# KeyServer HTTPs certificate file.
 |
-├───KeyServer-vx.x.x.jar			# KeyServer executable .jar file.
-|   
-├───general.properties				# KeyServer configuration file*.
+├───logs/ 						# Logs folder.
+|   |
+|   ├───security/ 				# Security logs folder.
+|   |   |
+|   |   ├───security.log       	# Current security log.
+|   |   |
+|   |   └───archived/			# Previous days status logs folder.
+|   |       |
+|   |       └───20xx-xx-xx.log	# Archeived security log.
+|   |
+|   └───status/					# KeyServer status logs folder.
+|       |
+|       ├───status.log      	# Current status log.
+|       |
+|       └───archived/			# Previous days status logs folder.
+|           |
+|           └───20xx-xx-xx.log	# Archeived status log.
 |
-└───HTTPS_keystore.ks				# HTTPs certificate file**.
-
+└───KeyServer-vx.x.x.jar		# KeyServer executable .jar file.
 ```
 
 **Notes**
 
-\* The user can change the 'general.properties' file place and name if it's specified as input parameter during KeyServer launch command. *See: [[How to use? / Launch KeyServer instance. / Optional fields.|KeyServer-Launch-Optional]]*
+\* The user can change the 'config.properties' file place and name if it's specified as input parameter during KeyServer launch command. *See: [[How to use? / Launch KeyServer instance. / Optional fields.|KeyServer-Launch-Optional]]*
 
-\*\*The HTTPs server certificate name and location can be specified on 'general.properties' configuration file.
+\*\*The HTTPs server certificate name and location must be specified inside 'config.properties' configuration file.

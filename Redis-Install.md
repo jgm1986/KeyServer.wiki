@@ -65,7 +65,7 @@ Change the `foobared` string with your own password. Save the changes and contin
 
 ## Redis Auto-start
 
-You can configure Redis for automatic start using Crontab. Open the Crontab editor with this command:
+Configure Redis for automatic start using Crontab. Open the Crontab editor with this command:
 
 ```
 $ crontab -e

@@ -1,6 +1,6 @@
 ## How to create a new self-signed certificate?
 
-The HTTPs socket uses an external certificate file for SSL security. This certificate could be generated easyly using tools as JDK Keytool, OpenSSL...
+The HTTPs socket uses an external certificate file for SSL security. This certificate could be generated easily using tools as JDK Keytool, OpenSSL...
 
 ### Windows
 
@@ -37,7 +37,7 @@ ct?
 C:\Users\ksuser\KeyServer>
 ```
 
-**Note:** Customize it with your own requierements. [[+Info](http://docs.oracle.com/javase/8/docs/technotes/tools/windows/keytool.html)]
+**Note:** Customize it with your own requirements. [[+Info](http://docs.oracle.com/javase/8/docs/technotes/tools/windows/keytool.html)]
 
 
 ### Linux (OpenSSL)

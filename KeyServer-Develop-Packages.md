@@ -101,7 +101,9 @@
     │   ├── install.sh
     │   └── README.md
     ├── ks_client
-    │   └── genRandomList.sh
+    │   ├── genRandomList.sh
+    │   ├── ksClient.jar
+    │   └── README.md
     ├── Redis DB
     │   ├── cleanDb.sh
     │   └── genCerts.sh

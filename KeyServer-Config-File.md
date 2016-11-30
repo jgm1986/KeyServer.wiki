@@ -44,7 +44,7 @@ dbCheckInterval=1000
 ## Config file parameters description
 
 **General**
-- *ksCheckUpdates*: This field is mandatory and the uints used are milliseconds. This value is used to set the interval value in milliseconds for check if there are a new KeyServer version available on GitHub. This interval is used to verify if the KeyServer HTTPS server certificate has been expired too. The value must be greather than 60000ms.
+- *ksCheckUpdates*: This field is mandatory and the units used are milliseconds. This value is used to set the interval value in milliseconds for check if there are a new KeyServer version available on GitHub. This interval is used to verify if the KeyServer HTTPS server certificate has been expired too. The value must be greather than 60000ms.
 
 **HTTPS Server Configuration**
 - *serverAddress*: IP listener address for KeyServer incoming requests.
@@ -52,7 +52,7 @@ dbCheckInterval=1000
 - *serverIpWhiteList*: This field is optional. Contains all IPs with authorization for KeyServer use. You can use all [InetAddress](http://docs.oracle.com/javase/8/docs/api/java/net/InetAddress.html?is-external=true) supported format. If you need more info about how to fill this field, please go to the [[IP white list|KeyServer-IPWhite-List]] section..
 
 **SSL parameters**
-- *serverKeyStoreFile*: File whith the server certificate and private key used by Jetty for create the https:// service.
+- *serverKeyStoreFile*: File with the server certificate and private key used by Jetty for create the https:// service.
 - *serverKeyStorePassword*: File key store password.
 - *serverKeyManagerPassword*: File key manager password.
 - *serverIdleTimeout*: The time in milliseconds that the connection can be idle before it is closed.
@@ -62,5 +62,5 @@ dbCheckInterval=1000
 - *dbPort*: Redis database port.
 - *dbPassword*:  This field is mandatory for security reasons. Be sure that this password is equals than the  specified during [Redis database security configuration process](Redis-Install).
 - *dbIndex*: This field is optional. It's required when the private keys will be stored in a Redis DB index different to 0. If the specified value is not valid or not included on config file, KeyServer will show a warning message and the execution will continue normally using 0 as DB index.
-- *dbCheckInterval*: This field is mandatory. Value specified in milliseconds. This value represents when the Redis DB connection will be tested with a PING periodically. If the DB connection is broken when the KeyServer is running, it will try to connect automatically. The field value must be greather than 100ms.
+- *dbCheckInterval*: This field is mandatory. Value specified in milliseconds. This value represents when the Redis DB connection will be tested with a PING periodically. If the DB connection is broken when the KeyServer is running, it will try to connect automatically. The field value must be greater than 100ms.
 

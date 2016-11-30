@@ -22,6 +22,7 @@ Follow this steps:
  ------   ---------------------------------------------------------------
     H      Shows help menu options.
     I      Shows KeyServer status and details.
+    S      Jetty HTTPs connection statistics.
 
     P      Provision: Insert a new private key inside KeyServer database.
     D      Delete: Remove a private key from the KeyServer database.
@@ -75,7 +76,7 @@ Write the certificate file full qualified name:
     ```
  Write the certificate expiration date. If you don't provide
  the date, the private key will be present inside database
- ulimited. You must remove it manually.
+ unlimited. You must remove it manually.
 
  Write the date using this format (yyyy.MM.dd-HH:mm:ss): 2017.01.15-09:07:00
     ```

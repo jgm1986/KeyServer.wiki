@@ -2,24 +2,25 @@
 
 ## Index
 
- - **File Structure**
+ - **KeyServer File Structure**
 	 - [[Folder Content|KeyServer-Folder-Content]]
  - **Pre-Installation Process**
 	1. [[Oracle Java 8 (JRE)|JavaRE-Install]]
 	2. [[Redis database|Redis-Install]]
 	3. [[GNU Screen|Screen-Install]]
-	4. [[OpenSSL|OpenSSL-Install]]
+	4. [[OpenSSL (*optional*)|OpenSSL-Install]]
  - **Installation Process**
 	1. [[KeyServer Install|KeyServer-Install]]
  - **Configuration**
  	- [[KeyServer self-signed certificate|KeyServer-Self-Signed-Certificate]]
  	- [[KeyServer configuration file|KeyServer-Config-File]]
- 	- [[IP white list file|KeyServer-IPWhite-List]]
+ 	- [[Client IP white list|KeyServer-IPWhite-List]]
  - **How to use?**
 	 - [[Launch KeyServer instance|KeyServer-Launch]]
 		 - [[Optional fields|KeyServer-Launch-Optional]]
 	 - [[Available Controls|KeyServer-Available-Controls]]
 		 - [[Show KeyServer global status|KeyServer-Status]]
+		 - [[Show KeyServer Statistics|KeyServer-Statistics]]
 		 - [[Private key provisioning|KeyServer-PK-Provision]]
 		 - [[Delete provisioned keys|KeyServer-PK-Delete]]
 		 - [[Find keys on database|KeyServer-PK-Find]]

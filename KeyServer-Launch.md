@@ -19,15 +19,18 @@ Follow these steps for execute the KeyServer:
 |                          OpenSource KeyServer                          |
 |                          --------------------                          |
 +------------------------------------------------------------------------+
-                                                                   v0.3.3
+                                                                   v0.4.0
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
-[ WARN ] - Redis DB index not present or not valid. Using default index (0).
 [ INFO ] - Database connection established.
 [ INFO ] - Loading HTTPs server certificate.
 [ INFO ] - HTTPs server certificate correctly loaded.
 [ INFO ] - Starting HTTP server...
-[ WARN ] - There are no whitelist file. Allowing all IPs.
+[ INFO ] - Logging initialized @1454ms
+[ INFO ] - jetty-9.3.z-SNAPSHOT
+[ INFO ] - x509=X509@7f9f7fe4(keyserver.domain.com,h=[],w=[]) for SslContextFactory@3f8ba041(file:///home/tid/config/ksserverkey.jks,null)
+[ INFO ] - Started ServerConnector@559ce2d{SSL,[ssl, http/1.1]}{0.0.0.0:1443}
+[ INFO ] - Started @2247ms
 [ INFO ] - KeyServer now is ready...
 >>
      ```

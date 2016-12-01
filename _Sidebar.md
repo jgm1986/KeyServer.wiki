@@ -35,7 +35,7 @@
 
 ## KeyServer Develop
 
- - [[Code Dependencies Management|docs/develop/info/KeyServer-Dependencies]]
+ - [[Code Dependencies Management|KeyServer-Dependencies]]
  - [[Maven Useful Commands|Maven-Commands]]
  - [[KeyServer Code Architecture|KeyServer-Develop-Architecture]]
  - [[Source Code Packages|KeyServer-Develop-Packages]]
@@ -44,5 +44,5 @@
 
 ### Testing & Performance
 
- - [[Certificate Tool|docs/develop/test/Tests-CertTool]]
- - [[JConsole|docs/develop/test/Performance-JConsole]]
+ - [[Certificate Tool|Tests-CertTool]]
+ - [[JConsole|Performance-JConsole]]

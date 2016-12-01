@@ -2,13 +2,13 @@
 
 ## Index
 
- - **File Structure**
+ - **KeyServer File Structure**
 	 - [[Folder Content|KeyServer-Folder-Content]]
  - **Pre-Installation Process**
 	1. [[Oracle Java 8 (JRE)|JavaRE-Install]]
 	2. [[Redis database|Redis-Install]]
 	3. [[GNU Screen|Screen-Install]]
-	4. [[OpenSSL|OpenSSL-Install]]
+	4. [[OpenSSL (*optional*)|OpenSSL-Install]]
  - **Installation Process**
 	1. [[KeyServer Install|KeyServer-Install]]
  - **Configuration**
@@ -35,7 +35,7 @@
 
 ## KeyServer Develop
 
- - [[Code Dependencies Management|KeyServer-Dependencies]]
+ - [[Code Dependencies Management|docs/develop/info/KeyServer-Dependencies]]
  - [[Maven Useful Commands|Maven-Commands]]
  - [[KeyServer Code Architecture|KeyServer-Develop-Architecture]]
  - [[Source Code Packages|KeyServer-Develop-Packages]]
@@ -44,5 +44,5 @@
 
 ### Testing & Performance
 
- - [[Certificate Tool|Tests-CertTool]]
- - [[JConsole|Performance-JConsole]]
+ - [[Certificate Tool|docs/develop/test/Tests-CertTool]]
+ - [[JConsole|docs/develop/test/Performance-JConsole]]

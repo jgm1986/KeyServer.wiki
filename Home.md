@@ -1,7 +1,5 @@
 # Open Source KeyServer
 
-![Powered by Jetty://](https://github.com/mami-project/KeyServer/wiki/small_powered_by.gif)
-
 ```
 +------------------------------------------------------------------------+
 |                          OpenSource KeyServer                          |

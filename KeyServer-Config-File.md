@@ -49,7 +49,7 @@ dbCheckInterval=1000
 **HTTPS Server Configuration**
 - *serverAddress*: IP listener address for KeyServer incoming requests.
 - *serverPort*: KeyServer listening port.
-- *serverIpWhiteList*: This field is optional. Contains all IPs with authorization for KeyServer use. You can use all [InetAddress](http://docs.oracle.com/javase/8/docs/api/java/net/InetAddress.html?is-external=true) supported format. If you need more info about how to fill this field, please go to the [[IP white list|KeyServer-IPWhite-List]] section..
+- *serverIpWhiteList*: This field is optional. Contains all IPs with authorization for KeyServer use. Go tho this section for learn more about this field: [[Client IP white list|KeyServer-IPWhite-List]].
 
 **SSL parameters**
 - *serverKeyStoreFile*: File with the server certificate and private key used by Jetty for create the https:// service.

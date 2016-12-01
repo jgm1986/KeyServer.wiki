@@ -29,7 +29,3 @@ The source code of the KeyServer has been developed using the following structur
                           |                      |      |                              |
                           +----------------------+      +------------------------------+
 ```
-
-## UML Class diagram
-
-![KeyServer v0.4.0 UML diagram.](https://github.com/mami-project/KeyServer/wiki/uml.png)

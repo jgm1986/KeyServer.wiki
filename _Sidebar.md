@@ -20,6 +20,7 @@
 		 - [[Optional fields|KeyServer-Launch-Optional]]
 	 - [[Available Controls|KeyServer-Available-Controls]]
 		 - [[Show KeyServer global status|KeyServer-Status]]
+		 - [[Show KeyServer Statistics|KeyServer-Statistics]]
 		 - [[Private key provisioning|KeyServer-PK-Provision]]
 		 - [[Delete provisioned keys|KeyServer-PK-Delete]]
 		 - [[Find keys on database|KeyServer-PK-Find]]

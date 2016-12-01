@@ -1,10 +1,11 @@
 # KeyServer IP White List
 
-This file contains the IPs with authorization to use the KeyServer. Otherwise, the KeyServer sends to the client an error. You only can write one IP for each line inside white list file. This is an example of the White List file content:
+This field contains the IPs with authorization access to the KeyServer. If this field is present inside KeyServer `config.properties` file, the KeyServer will process the incoming requests from these hosts. If an unauthorized IP address sends a requests, the KeyServer sends to the client an error. 
 
-```
-127.0.0.1
-192.168.11.2
+Write multiple IPs separated by `&` symbol. This is an example of the White List field content:
+
+```properties
+serverIpWhiteList=192.168.200.34 & 10.49.2.30 & 127.0.0.1
 ```
 
-**Note:** The whitelist is *optional*. If it's not present. All IP address can access to the KeyServer.
+**Warning:** The white list field is *optional*. If it's not present. All IP address can access to the KeyServer. 

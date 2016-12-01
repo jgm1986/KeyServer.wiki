@@ -1,6 +1,6 @@
 # KeyServer Monitoring Using JConsole
 
-Launch the KeyServer instance with the following parammeters for :
+Launch the KeyServer instance with the following parameters for :
 
 ```
 java -Djava.rmi.server.hostname=XXX.XXX.XXX.XXX -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=9005 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -jar KeyServer-X.X.X.jar

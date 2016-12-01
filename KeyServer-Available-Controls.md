@@ -12,6 +12,7 @@ The output should be similar to:
  ------   ---------------------------------------------------------------
     H      Shows help menu options.
     I      Shows KeyServer status and details.
+    S      Jetty HTTPs connection statistics.
 
     P      Provision: Insert a new private key inside KeyServer database.
     D      Delete: Remove a private key from the KeyServer database.

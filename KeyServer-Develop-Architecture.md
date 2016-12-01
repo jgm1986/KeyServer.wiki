@@ -1,6 +1,6 @@
 # KeyServer Code Architecture
 
-The source code of the KeyServer has been developed using the following structure since v0.3.0.
+The source code of the KeyServer has been developed using the following structure since v0.4.x.
 
 ```
                           +----------------------+
@@ -19,14 +19,13 @@ The source code of the KeyServer has been developed using the following structur
           |               |                      |      +------------------------------+
  +--------v--------+      |  +----------------+  |      |                              |
  |                 |      |  | Check Updates  |  <------>   HTTPS Server Controller    |
- |   Private Key   |      |  +----------------+  |      |                              |
- |     Provider    |      +----------------------+      +-----^----------------+-------+
- |                 |                  |                       |                |
- +-----------------+                  |                       |                |
-                                      |                 +-----+------+ +-------v-------+
-                          +-----------v----------+      |            | |               |
-                          |                      |      |  Security  | | HTTPS Request |
-                          | Database Controller  |      | Controller | |   Processor   |
-                          |                      |      |            | |               |
-                          +----------------------+      +------------+ +---------------+
+ |   Private Key   |      |  +----------------+  |      |       (Jetty Embedded)       |
+ |     Provider    |      +----------------------+      +---------------+--------------+
+ |                 |                  |                                 |       
+ +-----------------+                  |                                 |       
+                          +-----------v----------+      +---------------v--------------+                           
+                          |                      |      |                              |
+                          | Database Controller  |      |    HTTPS Request Processor   |
+                          |                      |      |                              |
+                          +----------------------+      +------------------------------+
 ```

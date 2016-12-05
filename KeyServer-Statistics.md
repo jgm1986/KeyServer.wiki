@@ -3,29 +3,27 @@
 This section shows the number of request processed by the KeyServer, errors and others statistical values:
 
 ```
->> s
-
                          - Connection Status -
                          ---------------------
-  Dispatches
-  ----------
-   - Total dispatched: 475
-   - Active connections: 3
-   - Active requests: 3
-   - Max active dispatched: 5
-   - Dispatched Time (Max / Mean): 2347ms / 251.35805084745763ms
-   - Total requests expired: 0
-   - Dispatched time (Max / Mean): 2347ms / 251.35805084745763ms
-   - Total request handler: 475
-   - Total active requests max: 5
+  Stats
+  -----
+   - Total dispatched: 0
+   - Current dispatches active: 0
+   - Current active requests: 0
+   - Max number of dispatched: 0
+   - Request dispatch time (Max / Mean): 0ms / NaNms
+   - Number of requests expired while suspended: 0
+   - Dispatched request time (Max / Mean): 0ms / NaNms
+   - Total request handled: 0
+   - Maximum number of active requests: 0
 
-  Responses
-  ---------
-   - 1xx responses:	0
-   - 2xx responses:	467
-   - 3xx responses:	0
-   - 4xx responses:	5
-   - 5xx responses:	0
+  HTTP Response Status Codes
+  --------------------------
+   - 1xx (Informational):	0
+   - 2xx (Success):		0
+   - 3xx (Redirection):		0
+   - 4xx (Client Error):	0
+   - 5xx (Server Error):	0
 
 >>
 ```

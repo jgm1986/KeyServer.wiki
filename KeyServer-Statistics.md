@@ -20,7 +20,7 @@ This section shows the number of request processed by the KeyServer, errors and 
   HTTP Response Status Codes
   --------------------------
    - 1xx (Informational):	0
-   - 2xx (Success):		0
+   - 2xx (Success):			0
    - 3xx (Redirection):		0
    - 4xx (Client Error):	0
    - 5xx (Server Error):	0

@@ -3,6 +3,8 @@
 This section shows the number of request processed by the KeyServer, errors and others statistical values:
 
 ```
+>> s
+
                          - Connection Status -
                          ---------------------
   Stats

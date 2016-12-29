@@ -19,19 +19,19 @@ A correct installation of the KeyServer tool should be contain the following fil
 |      |
 |      ├───status.log      			# Current status log.
 |      |
-|      └───archeived/				# Previous days status logs folder.
+|      └───archived/				# Previous days status logs folder.
 |                  |
-|                  ├───jetty/ 		# Jetty archeived logs folder.
+|                  ├───jetty/ 		# Jetty archived logs folder.
 |                  |       |
-|                  |       └───20xx-xx-xx.log 			# Archeived Jetty server log.
+|                  |       └───20xx-xx-xx.log 			# Archived Jetty server log.
 |                  |
-|                  ├───security/ 	# Security archeived logs folder.
+|                  ├───security/ 	# Security archived logs folder.
 |                  |          |
-|                  |          └───20xx-xx-xx.log 		# Archeived security log.
+|                  |          └───20xx-xx-xx.log 		# Archived security log.
 |                  |
-|                  └───status/		# KeyServer status archeived logs folder.
+|                  └───status/		# KeyServer status archived logs folder.
 |                           |
-|                           └───20xx-xx-xx.log 			# Archeived status log.
+|                           └───20xx-xx-xx.log 			# Archived status log.
 |
 └───KeyServer-vx.x.x.jar			# KeyServer executable .jar file.
 ```

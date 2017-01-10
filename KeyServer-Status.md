@@ -7,21 +7,21 @@ If you need to check the status from a running KeyServer, write 'I' and press 'E
 
                           - KeyServer Status -
                           --------------------
-  Info
+  Info 
   ----
-  - Running since: Tue Nov 29 17:19:18 CET 2016
-  - Current version: v0.4.0
-  - Last version available: v0.4.0
+  - Running since: Tue Jan 10 14:24:54 CET 2017
+  - Current version: v0.4.2
+  - Last version available: v0.4.2
     URL: https://github.com/mami-project/KeyServer
-
+  
   Services
   --------
   - Redis Status:
-        Connection active: true
+  	Connection active: true
   - Jetty HTTPS Server Status: STARTED
-        Certificate expiration date: Sun Nov 01 11:51:18 CET 2116
-        Certificate remaining days: 36495
+  	Certificate expiration date: Sun Nov 01 11:51:18 CET 2116
+  	Certificate remaining days: 36453
 
 
->>
+>> 
 ```

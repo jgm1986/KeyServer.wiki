@@ -16,23 +16,25 @@ Follow these steps for execute the KeyServer:
 
 
 +------------------------------------------------------------------------+
-|                          OpenSource KeyServer                          |
-|                          --------------------                          |
+|             _  __          ____                                        |
+|            | |/ /___ _   _/ ___|  ___ _ ____   _____ _ __              |
+|            | ' // _ \ | | \___ \ / _ \ '__\ \ / / _ \ '__|             |
+|            | . \  __/ |_| |___) |  __/ |   \ V /  __/ |                |
+|            |_|\_\___|\__, |____/ \___|_|    \_/ \___|_|                |
+|                     |___/                                       v0.4.2 |
 +------------------------------------------------------------------------+
-                                                                   v0.4.0
+ https://github.com/mami-project/KeyServer 
+
 [ INFO ] - Configuration file correctly loaded.
 [ INFO ] - Connecting to database.
 [ INFO ] - Database connection established.
 [ INFO ] - Loading HTTPs server certificate.
 [ INFO ] - HTTPs server certificate correctly loaded.
-[ INFO ] - Starting HTTP server...
-[ INFO ] - Logging initialized @1454ms
-[ INFO ] - jetty-9.3.z-SNAPSHOT
-[ INFO ] - x509=X509@7f9f7fe4(keyserver.domain.com,h=[],w=[]) for SslContextFactory@3f8ba041(file:///home/tid/config/ksserverkey.jks,null)
-[ INFO ] - Started ServerConnector@559ce2d{SSL,[ssl, http/1.1]}{0.0.0.0:1443}
-[ INFO ] - Started @2247ms
+[ INFO ] - Starting HTTP server... 
+[ WARN ] - There is no whitelist field defined inside config file.
+		Allowing KeyServer access to all IPs!
 [ INFO ] - KeyServer now is ready...
->>
+>> 
      ```
 
 **Note:**

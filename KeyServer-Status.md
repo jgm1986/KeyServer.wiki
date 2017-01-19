@@ -3,25 +3,29 @@
 If you need to check the status from a running KeyServer, write 'I' and press 'ENTER'. You will get an output similar to:
 
 ```
->> i
+>> s
 
-                          - KeyServer Status -
-                          --------------------
-  Info 
-  ----
-  - Running since: Tue Jan 10 14:24:54 CET 2017
-  - Current version: v0.4.2
-  - Last version available: v0.4.2
-    URL: https://github.com/mami-project/KeyServer
-  
-  Services
-  --------
-  - Redis Status:
-  	Connection active: true
-  - Jetty HTTPS Server Status: STARTED
-  	Certificate expiration date: Sun Nov 01 11:51:18 CET 2116
-  	Certificate remaining days: 36453
+                         - Connection Status -
+                         ---------------------
+  Stats
+  -----
+   - Total dispatched: 0
+   - Current dispatches active: 0
+   - Current active requests: 0
+   - Max number of dispatched: 0
+   - Request dispatch time (Max / Mean): 0ms / NaNms
+   - Number of requests expired while suspended: 0
+   - Dispatched request time (Max / Mean): 0ms / NaNms
+   - Total request handled: 0
+   - Maximum number of active requests: 0
 
+  HTTP Response Status Codes
+  --------------------------
+   - 1xx (Informational):       0
+   - 2xx (Success):             0
+   - 3xx (Redirection):         0
+   - 4xx (Client Error):        0
+   - 5xx (Server Error):        0
 
->> 
+>>
 ```

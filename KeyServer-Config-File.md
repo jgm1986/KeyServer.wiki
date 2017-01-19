@@ -31,10 +31,10 @@ serverKeyStoreFile=config/ksserverkey.jks
 serverKeyStorePassword=123456
 serverKeyManagerPassword=123456
 serverIdleTimeout=30000
-serverIpWhiteList=127.0.0.1
+serverIpWhiteList=127.0.0.1 & 192.168.1.30
 
 ## Data Base Configuration
-dbAddress=127.0.0.1 & 192.168.1.30
+dbAddress=127.0.0.1
 dbPort=6379
 dbPassword=foobared
 dbIndex=0

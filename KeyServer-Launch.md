@@ -7,7 +7,7 @@ Follow these steps for execute the KeyServer:
  3. If will be necessary, please add the IP address from your authorized hosts to the [[Whitelist file|KeyServer-IPWhite-List]].
  4. The KeyServer instance runs under [[Java 8|JavaRE-Install]]. Please execute this command as 'root':
  ```
- $ sudo java -jar KeyServer-v0.4.3.jar
+ $ sudo java -jar KeyServer-v0.4.4.jar
 
  ```
  5.  If all works correctly, the KeyServer will start and you'll see an output similar to:
@@ -21,7 +21,7 @@ Follow these steps for execute the KeyServer:
 |            | ' // _ \ | | \___ \ / _ \ '__\ \ / / _ \ '__|             |
 |            | . \  __/ |_| |___) |  __/ |   \ V /  __/ |                |
 |            |_|\_\___|\__, |____/ \___|_|    \_/ \___|_|                |
-|                     |___/                                       v0.4.3 |
+|                     |___/                                       v0.4.4 |
 +------------------------------------------------------------------------+
  https://github.com/mami-project/KeyServer
 
